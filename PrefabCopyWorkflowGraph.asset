@@ -16,35 +16,39 @@ MonoBehaviour:
   nodes:
   - guid: a2dfc9c3f2d14f3199e507db1c44ed06
     nodeType: asset-database/refresh
-    position: {x: 286.66666, y: 183.33333}
+    position: {x: 0, y: 0}
     jsonData: 
-  - guid: ccc9719762c84d5f8d1c0dee8d6f3c2b
-    nodeType: data/directory
-    position: {x: 249.33333, y: 304.66666}
-    jsonData: '{"folderAssetPath":"Assets/New Folder","manualPath":"","outputKey":"DirectoryPath"}'
   - guid: d532919d21924a229615fd899cf26bed
     nodeType: prefab-copy/create-folders
-    position: {x: 606, y: 277.33334}
+    position: {x: 0, y: 0}
     jsonData: 
   - guid: 53ea55b78e704e8785c4eb9425dc67aa
     nodeType: data/prefab-asset
-    position: {x: 659.3333, y: 148}
+    position: {x: 0, y: 0}
     jsonData: '{"prefabAssetPath":"Assets/AppAssets/Avatar/ResAB/Character/SuSheRuChang/JS908/JS908.prefab"}'
   - guid: 8ae57221c55e4bc886224b6d7339b082
     nodeType: prefab-copy/copy-root-prefab
-    position: {x: 1008, y: 214}
+    position: {x: 0, y: 0}
     jsonData: 
   - guid: 0b8eb959438f444f8f25449428f0be95
     nodeType: prefab-copy/copy-mesh-renderer-materials
-    position: {x: 1440, y: 249.33334}
+    position: {x: 0, y: 0}
     jsonData: 
+  - guid: ccc9719762c84d5f8d1c0dee8d6f3c2b
+    nodeType: data/directory
+    position: {x: 0, y: 0}
+    jsonData: '{"folderAssetPath":"Assets/New Folder","manualPath":"","outputKey":"DirectoryPath"}'
   - guid: 5a139f4ac22f4de3bde92a40638a7f3a
     nodeType: prefab-copy/copy-material-textures
-    position: {x: 1799.3334, y: 340.66666}
+    position: {x: 0, y: 0}
+    jsonData: 
+  - guid: 3c6a4e53d737426fab3c168277a65086
+    nodeType: prefab-copy/save-prefab
+    position: {x: 0, y: 0}
     jsonData: 
   - guid: 9449817cde1947629ca61edc7478c126
     nodeType: asset-database/refresh
-    position: {x: 2122.6667, y: 340.66666}
+    position: {x: 0, y: 0}
     jsonData: 
   edges:
   - fromNodeGuid: ccc9719762c84d5f8d1c0dee8d6f3c2b
@@ -91,7 +95,15 @@ MonoBehaviour:
     toNodeGuid: 5a139f4ac22f4de3bde92a40638a7f3a
     outputPort: "\u8D34\u56FE\u76EE\u5F55"
     inputPort: "\u8D34\u56FE\u76EE\u5F55"
+  - fromNodeGuid: 0b8eb959438f444f8f25449428f0be95
+    toNodeGuid: 3c6a4e53d737426fab3c168277a65086
+    outputPort: "\u5DE5\u4F5C\u9884\u5236\u4F53"
+    inputPort: "\u5DE5\u4F5C\u9884\u5236\u4F53"
   - fromNodeGuid: 5a139f4ac22f4de3bde92a40638a7f3a
+    toNodeGuid: 3c6a4e53d737426fab3c168277a65086
+    outputPort: "\u6D41\u7A0B\u8F93\u51FA"
+    inputPort: "\u6D41\u7A0B\u8F93\u5165"
+  - fromNodeGuid: 3c6a4e53d737426fab3c168277a65086
     toNodeGuid: 9449817cde1947629ca61edc7478c126
     outputPort: "\u6D41\u7A0B\u8F93\u51FA"
     inputPort: "\u6D41\u7A0B\u8F93\u5165"

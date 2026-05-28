@@ -25,11 +25,11 @@ namespace WorkFlowTool.PrefabCopy
         public bool EnableVerboseLog;
         public bool EnableStepTimingLog = true;
 
-        internal PrefabCopyLegacyService LegacyService;
+        internal PrefabCopyService Service;
 
-        internal PrefabCopyLegacyService GetLegacyService()
+        internal PrefabCopyService GetService()
         {
-            return LegacyService ?? (LegacyService = new PrefabCopyLegacyService());
+            return Service ?? (Service = new PrefabCopyService());
         }
     }
 }

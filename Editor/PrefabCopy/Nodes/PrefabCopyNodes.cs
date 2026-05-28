@@ -231,7 +231,7 @@ namespace WorkFlowTool.PrefabCopy.Nodes
         public override WorkflowNodeResult Execute(WorkflowContext context)
         {
             PrefabCopyContext prefabContext = GetPrefabCopyContext(context);
-            prefabContext.GetLegacyService().SetupCategorizedOutputPaths(prefabContext);
+            prefabContext.GetService().SetupCategorizedOutputPaths(prefabContext);
             return Success("PrefabCopy 分类目录创建完成。");
         }
     }
@@ -244,7 +244,7 @@ namespace WorkFlowTool.PrefabCopy.Nodes
         public override WorkflowNodeResult Execute(WorkflowContext context)
         {
             PrefabCopyContext prefabContext = GetPrefabCopyContext(context);
-            prefabContext.GetLegacyService().CopyRootPrefab(prefabContext);
+            prefabContext.GetService().CopyRootPrefab(prefabContext);
             return prefabContext.WorkingPrefabInstance == null
                 ? WorkflowNodeResult.Failure("复制根 Prefab 失败。")
                 : Success("根 Prefab 复制完成。");
@@ -259,7 +259,7 @@ namespace WorkFlowTool.PrefabCopy.Nodes
         public override WorkflowNodeResult Execute(WorkflowContext context)
         {
             PrefabCopyContext prefabContext = GetPrefabCopyContext(context);
-            prefabContext.GetLegacyService().CopyMeshRendererMaterials(prefabContext);
+            prefabContext.GetService().CopyMeshRendererMaterials(prefabContext);
             return Success("MeshRenderer 材质复制完成。");
         }
     }
@@ -272,7 +272,7 @@ namespace WorkFlowTool.PrefabCopy.Nodes
         public override WorkflowNodeResult Execute(WorkflowContext context)
         {
             PrefabCopyContext prefabContext = GetPrefabCopyContext(context);
-            prefabContext.GetLegacyService().CopyParticleMaterials(prefabContext);
+            prefabContext.GetService().CopyParticleMaterials(prefabContext);
             return Success("粒子材质复制完成。");
         }
     }
@@ -285,7 +285,7 @@ namespace WorkFlowTool.PrefabCopy.Nodes
         public override WorkflowNodeResult Execute(WorkflowContext context)
         {
             PrefabCopyContext prefabContext = GetPrefabCopyContext(context);
-            prefabContext.GetLegacyService().CopyParticleMeshes(prefabContext);
+            prefabContext.GetService().CopyParticleMeshes(prefabContext);
             return Success("粒子网格复制完成。");
         }
     }
@@ -298,7 +298,7 @@ namespace WorkFlowTool.PrefabCopy.Nodes
         public override WorkflowNodeResult Execute(WorkflowContext context)
         {
             PrefabCopyContext prefabContext = GetPrefabCopyContext(context);
-            string status = prefabContext.GetLegacyService().CopyImageTextResources(prefabContext);
+            string status = prefabContext.GetService().CopyImageTextResources(prefabContext);
             return Success(status);
         }
     }
@@ -311,7 +311,7 @@ namespace WorkFlowTool.PrefabCopy.Nodes
         public override WorkflowNodeResult Execute(WorkflowContext context)
         {
             PrefabCopyContext prefabContext = GetPrefabCopyContext(context);
-            string status = prefabContext.GetLegacyService().CopyMaterialTextures(prefabContext);
+            string status = prefabContext.GetService().CopyMaterialTextures(prefabContext);
             return Success(status);
         }
     }
@@ -324,7 +324,7 @@ namespace WorkFlowTool.PrefabCopy.Nodes
         public override WorkflowNodeResult Execute(WorkflowContext context)
         {
             PrefabCopyContext prefabContext = GetPrefabCopyContext(context);
-            prefabContext.GetLegacyService().CopyMeshFilterMeshes(prefabContext);
+            prefabContext.GetService().CopyMeshFilterMeshes(prefabContext);
             return Success("MeshFilter 网格复制完成。");
         }
     }
@@ -337,7 +337,7 @@ namespace WorkFlowTool.PrefabCopy.Nodes
         public override WorkflowNodeResult Execute(WorkflowContext context)
         {
             PrefabCopyContext prefabContext = GetPrefabCopyContext(context);
-            prefabContext.GetLegacyService().CopyAnimationTimeline(prefabContext);
+            prefabContext.GetService().CopyAnimationTimeline(prefabContext);
             return Success("动画 Timeline 复制完成。");
         }
     }
@@ -350,7 +350,7 @@ namespace WorkFlowTool.PrefabCopy.Nodes
         public override WorkflowNodeResult Execute(WorkflowContext context)
         {
             PrefabCopyContext prefabContext = GetPrefabCopyContext(context);
-            bool saved = prefabContext.GetLegacyService().SaveCurrentPrefab(prefabContext);
+            bool saved = prefabContext.GetService().SaveCurrentPrefab(prefabContext);
             return saved ? Success("Prefab 保存完成。") : WorkflowNodeResult.Failure("Prefab 保存失败。");
         }
     }
